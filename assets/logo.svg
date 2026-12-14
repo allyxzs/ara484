@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <rect x="14" y="34" width="212" height="152" rx="16" fill="#2e2e34"/>
+  <rect x="14" y="34" width="212" height="152" rx="16" fill="none" stroke="#101013" stroke-width="4"/>
+  <path d="M34 58 h172 l-14 34 H48 Z" fill="#f3e9d2"/>
+  <rect x="52" y="100" width="136" height="52" rx="10" fill="#17130f"/>
+  <circle cx="86" cy="126" r="21" fill="#57402a"/>
+  <circle cx="154" cy="126" r="21" fill="#57402a"/>
+  <g fill="#e8e4da">
+    <rect x="82" y="108" width="8" height="14" rx="3"/>
+    <rect x="82" y="130" width="8" height="14" rx="3"/>
+    <rect x="70" y="122" width="14" height="8" rx="3"/>
+    <rect x="88" y="122" width="14" height="8" rx="3"/>
+    <rect x="150" y="108" width="8" height="14" rx="3"/>
+    <rect x="150" y="130" width="8" height="14" rx="3"/>
+    <rect x="138" y="122" width="14" height="8" rx="3"/>
+    <rect x="156" y="122" width="14" height="8" rx="3"/>
+  </g>
+  <circle cx="86" cy="126" r="6" fill="#e8e4da"/>
+  <circle cx="154" cy="126" r="6" fill="#e8e4da"/>
+  <path d="M52 186 L76 160 h88 l24 26 Z" fill="#232328" stroke="#101013" stroke-width="3"/>
+  <circle cx="96" cy="176" r="5" fill="#101013"/>
+  <circle cx="144" cy="176" r="5" fill="#101013"/>
+  <text x="120" y="82" text-anchor="middle" font-family="Georgia, serif" font-size="21" font-weight="bold" fill="#5a3a1a">DITADO</text>
+  <circle cx="196" cy="70" r="11" fill="none" stroke="#c7512c" stroke-width="3"/>
+  <text x="196" y="76" text-anchor="middle" font-family="Georgia, serif" font-size="13" font-weight="bold" fill="#c7512c">A</text>
+  <circle cx="206" cy="206" r="17" fill="#e23b22"/>
+  <circle cx="206" cy="206" r="17" fill="none" stroke="#8a1f10" stroke-width="3"/>
+</svg>
